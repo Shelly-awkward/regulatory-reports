@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-06 20:02 UTC",
-  "last_batch": "2026-12-06",
-  "total": 184,
+  "last_updated": "2026-12-14 03:29 UTC",
+  "last_batch": "2026-12-14",
+  "total": 188,
   "sources_meta": {
     "IOSCO": {
       "name": "IOSCO",
@@ -48,36 +48,96 @@
   "reports": [
     {
       "source": "FSB",
+      "title_en": "Strengthening global financial resilience in a changing world",
+      "url": "https://www.fsb.org/2026/12/duplicate-strengthening-global-financial-resilience-the-fsb-and-g20s-shared-mission/",
+      "date": "2026-12-10",
+      "summary_en": "In this article, FSB Chair, Andrew Bailey, discusses the FSB’s work to strengthen resilience and modernise regulation in the face of new technologies and evolving market structures.",
+      "id": "884ade7c6256",
+      "first_seen": "2026-12-14",
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "FSB",
+      "title_en": "FSB Regional Consultative Group for the Commonwealth of Independent States meets in Dilijan",
+      "url": "https://www.fsb.org/2026/12/fsb-regional-consultative-group-for-the-commonwealth-of-independent-states-meets-in-dilijan-2/",
+      "date": "2026-12-09",
+      "summary_en": "Central Bank of Armenia hosts the FSB CIS group in Dilijan.",
+      "id": "f3b0a39089aa",
+      "first_seen": "2026-12-14",
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "FSB",
+      "title_en": "Opening remarks on tokenisation at the Global Financial Regulators Summit",
+      "url": "https://www.fsb.org/2026/12/opening-remarks-on-tokenisation-at-the-global-financial-regulators-summit/",
+      "date": "2026-12-09",
+      "summary_en": "Martin Moloney, Deputy Secretary General of the FSB, asks what is the way forward for tokenisation, at the Global Financial Regulators Summit, Anbu Dhabi.",
+      "id": "cde8caa331aa",
+      "first_seen": "2026-12-14",
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "IFAC",
+      "title_en": "IFAC 2027 Business Plan: Listening, Delivering, and Advocating for the Global Accountancy Profession",
+      "url": "https://www.ifac.org/knowledge-gateway/discussion/ifac-2027-business-plan-listening-delivering-and-advocating-global-accountancy-profession",
+      "date": "2026-12-07",
+      "summary_en": "",
+      "id": "21929b555764",
+      "first_seen": "2026-12-14",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "id": "b81e0dd03326",
+      "source": "FSB",
       "title_en": "FSB Regional Consultative Group for the Middle East and North Africa meets in Cairo",
+      "title_zh": "",
+      "summary_en": "Central Bank of Egypt hosts the FSB MENA group in Cairo.",
+      "summary_checked": false,
+      "date_checked": false,
+      "trusted": false,
+      "intro": "",
       "url": "https://www.fsb.org/2026/12/fsb-regional-consultative-group-for-the-middle-east-and-north-africa-meets-in-cairo/",
       "date": "2026-12-03",
-      "summary_en": "Central Bank of Egypt hosts the FSB MENA group in Cairo.",
-      "id": "b81e0dd03326",
       "first_seen": "2026-12-06",
-      "title_zh": "",
-      "intro": ""
+      "key_points_zh": [],
+      "key_points_checked": false
     },
     {
+      "id": "d41f470cbc6a",
       "source": "FSB",
       "title_en": "Ready for crisis: Are we the cranes of today? Turning resolution frameworks into effective action",
+      "title_zh": "",
+      "summary_en": "Dominique Laboureix, Chair of the FSB Resolution Steering Group, outlines what crisis preparedness means and the role of the FSB in turning resolution frameworks into effective action.",
+      "summary_checked": false,
+      "date_checked": false,
+      "trusted": false,
+      "intro": "",
       "url": "https://www.fsb.org/2026/12/ready-for-crisis-are-we-the-cranes-of-today-turning-resolution-frameworks-into-effective-action/",
       "date": "2026-12-02",
-      "summary_en": "Dominique Laboureix, Chair of the FSB Resolution Steering Group, outlines what crisis preparedness means and the role of the FSB in turning resolution frameworks into effective action.",
-      "id": "d41f470cbc6a",
       "first_seen": "2026-12-06",
-      "title_zh": "",
-      "intro": ""
+      "key_points_zh": [],
+      "key_points_checked": false
     },
     {
+      "id": "9b8f2d51e1a4",
       "source": "FSB",
       "title_en": "OTC Derivatives Market Reforms: Implementation progress in 2026",
+      "title_zh": "",
+      "summary_en": "Final implementation progress report on over-the-counter (OTC) derivatives market reforms finds that frameworks are largely in place across member jurisdictions, with limited gaps remaining.",
+      "summary_checked": false,
+      "date_checked": false,
+      "trusted": false,
+      "intro": "",
       "url": "https://www.fsb.org/2026/11/otc-derivatives-market-reforms-implementation-progress-in-2026/",
       "date": "2026-11-30",
-      "summary_en": "Final implementation progress report on over-the-counter (OTC) derivatives market reforms finds that frameworks are largely in place across member jurisdictions, with limited gaps remaining.",
-      "id": "9b8f2d51e1a4",
       "first_seen": "2026-12-06",
-      "title_zh": "",
-      "intro": ""
+      "key_points_zh": [],
+      "key_points_checked": false
     },
     {
       "id": "2fdc06049312",
