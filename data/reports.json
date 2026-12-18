@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-14 03:29 UTC",
-  "last_batch": "2026-12-14",
-  "total": 188,
+  "last_updated": "2026-12-18 03:18 UTC",
+  "last_batch": "2026-12-18",
+  "total": 221,
   "sources_meta": {
     "IOSCO": {
       "name": "IOSCO",
@@ -47,46 +47,194 @@
   },
   "reports": [
     {
+      "source": "PCAOB",
+      "title_en": "PCAOB Publishes Staff Guidance for Auditors Regarding Companies’ Use of Super Intelligence in Financial Reporting",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-for-auditors-regarding-companies--use-of-super-intelligence-in-financial-reporting",
+      "date": "2026-12-17",
+      "summary_en": "The Public Company Accounting Oversight Board (PCAOB) today published staff guidance that highlights considerations for auditors when Super Intelligence (SI) is used by the company in financial reporting. While year-end PCAOB guidance is uncommon, the rapidly evolving nature of SI makes it necessary for the PCAOB to provide timely direction to assist auditors. This PCAOB staff guidance is also intended to complement the recent statement made by the Chief Accountant of the United States Securities and Exchange Commission, Kurt Hohl.",
+      "trusted": true,
+      "id": "ec8d310ea635",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "IFIAR",
+      "title_en": "IFIAR comments on IAASB’s Audit Evidence and Risk Response EDs (ISA 330, 500, 520) – 15 December 2026",
+      "url": "https://www.ifiar.org/latest-news/ifiar-comments-on-iaasbs-audit-evidence-and-risk-response-eds-isa-330-500-520-15-december-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ifiar-comments-on-iaasbs-audit-evidence-and-risk-response-eds-isa-330-500-520-15-december-2026",
+      "date": "2026-12-16",
+      "summary_en": "View the comment letter",
+      "id": "b9469c7f9e63",
+      "first_seen": "2026-12-18",
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "FSB",
+      "title_en": "Introductory remarks by Michelle W. Bowman at the FSB virtual outreach event on the consultation report for regulatory and supervisory modernisation",
+      "url": "https://www.fsb.org/2026/12/introductory-remarks-by-michelle-w-bowman-at-the-fsb-virtual-outreach-event-on-the-consultation-report-for-regulatory-and-supervisory-modernisation/",
+      "date": "2026-12-15",
+      "summary_en": "In this speech, Michelle W. Bowman, Chair of the FSB Standing Committee on Supervisory and Regulatory Cooperation, discusses modernisation in the FSB context and why it matters.",
+      "id": "b3d129d462f1",
+      "first_seen": "2026-12-18",
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "FSB",
+      "title_en": "Global Monitoring Report on Nonbank Financial Intermediation 2026",
+      "url": "https://www.fsb.org/2026/12/global-monitoring-report-on-nonbank-financial-intermediation-2026/",
+      "date": "2026-12-15",
+      "summary_en": "The abridged Global Monitoring Report on nonbank financial intermediation (NBFI) accompanies the new dashboard and is published biennially; fuller reports will appear in alternate years.",
+      "id": "313856877deb",
+      "first_seen": "2026-12-18",
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "FSB",
+      "title_en": "FSB reports rise in nonbank financial intermediation to $298.1 trillion in 2025",
+      "url": "https://www.fsb.org/2026/12/fsb-reports-rise-in-nonbank-financial-intermediation-to-298-1-trillion-in-2025/",
+      "date": "2026-12-15",
+      "summary_en": "Nonbank financial intermediation assets hit a record share of global financial assets in 2025.",
+      "id": "b1a4318387ae",
+      "first_seen": "2026-12-18",
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "FSB",
+      "title_en": "FSB consults on metrics for a common global approach to monitoring nonbank leverage in sovereign bond markets",
+      "url": "https://www.fsb.org/2026/12/fsb-consults-on-metrics-for-a-common-global-approach-to-monitoring-nonbank-leverage-in-sovereign-bond-markets/",
+      "date": "2026-12-14",
+      "summary_en": "FSB proposes a common analytical approach for authorities to identify and monitor vulnerabilities and financial stability risks related to nonbank leveraged trading strategies in sovereign bond markets.",
+      "id": "d3b64c95d1c1",
+      "first_seen": "2026-12-18",
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "FSB",
+      "title_en": "Nonbank Leveraged Trading Strategies in Sovereign Bond Markets: Metrics for Financial Stability Monitoring – Consultation report",
+      "url": "https://www.fsb.org/2026/12/nonbank-leveraged-trading-strategies-in-sovereign-bond-markets-metrics-for-financial-stability-monitoring-consultation-report/",
+      "date": "2026-12-14",
+      "summary_en": "FSB seeks feedback on its proposed metrics to help authorities identify and monitor vulnerabilities and financial stability risks related to nonbank leveraged trading strategies in sovereign bond markets.",
+      "id": "a583eee23c6c",
+      "first_seen": "2026-12-18",
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "PCAOB Updates Quality Control Implementation Resources Following SEC Approval of QC 1000 Amendments",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-updates-quality-control-implementation-resources-following-sec-approval-of-qc-1000-amendments",
+      "date": "2026-12-11",
+      "summary_en": "The Public Company Accounting Oversight Board (PCAOB) has updated its suite of quality control resources following the U.S. Securities and Exchange Commission’s recent approval of amendments to QC 1000, A Firm’s System of Quality Control , and related rule and forms to reflect the changes.",
+      "trusted": true,
+      "id": "717a1d9e31e2",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
       "source": "FSB",
       "title_en": "Strengthening global financial resilience in a changing world",
-      "url": "https://www.fsb.org/2026/12/duplicate-strengthening-global-financial-resilience-the-fsb-and-g20s-shared-mission/",
+      "url": "https://www.fsb.org/2026/12/strengthening-global-financial-resilience-in-a-changing-world/",
       "date": "2026-12-10",
       "summary_en": "In this article, FSB Chair, Andrew Bailey, discusses the FSB’s work to strengthen resilience and modernise regulation in the face of new technologies and evolving market structures.",
-      "id": "884ade7c6256",
-      "first_seen": "2026-12-14",
+      "id": "94d164e79ff3",
+      "first_seen": "2026-12-18",
       "title_zh": "",
       "intro": ""
     },
     {
+      "id": "884ade7c6256",
+      "source": "FSB",
+      "title_en": "Strengthening global financial resilience in a changing world",
+      "title_zh": "",
+      "summary_en": "In this article, FSB Chair, Andrew Bailey, discusses the FSB’s work to strengthen resilience and modernise regulation in the face of new technologies and evolving market structures.",
+      "summary_checked": false,
+      "date_checked": false,
+      "trusted": false,
+      "intro": "",
+      "url": "https://www.fsb.org/2026/12/duplicate-strengthening-global-financial-resilience-the-fsb-and-g20s-shared-mission/",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-14",
+      "key_points_zh": [],
+      "key_points_checked": false
+    },
+    {
+      "id": "f3b0a39089aa",
       "source": "FSB",
       "title_en": "FSB Regional Consultative Group for the Commonwealth of Independent States meets in Dilijan",
+      "title_zh": "",
+      "summary_en": "Central Bank of Armenia hosts the FSB CIS group in Dilijan.",
+      "summary_checked": false,
+      "date_checked": false,
+      "trusted": false,
+      "intro": "",
       "url": "https://www.fsb.org/2026/12/fsb-regional-consultative-group-for-the-commonwealth-of-independent-states-meets-in-dilijan-2/",
       "date": "2026-12-09",
-      "summary_en": "Central Bank of Armenia hosts the FSB CIS group in Dilijan.",
-      "id": "f3b0a39089aa",
       "first_seen": "2026-12-14",
-      "title_zh": "",
-      "intro": ""
+      "key_points_zh": [],
+      "key_points_checked": false
     },
     {
+      "id": "cde8caa331aa",
       "source": "FSB",
       "title_en": "Opening remarks on tokenisation at the Global Financial Regulators Summit",
+      "title_zh": "",
+      "summary_en": "Martin Moloney, Deputy Secretary General of the FSB, asks what is the way forward for tokenisation, at the Global Financial Regulators Summit, Anbu Dhabi.",
+      "summary_checked": false,
+      "date_checked": false,
+      "trusted": false,
+      "intro": "",
       "url": "https://www.fsb.org/2026/12/opening-remarks-on-tokenisation-at-the-global-financial-regulators-summit/",
       "date": "2026-12-09",
-      "summary_en": "Martin Moloney, Deputy Secretary General of the FSB, asks what is the way forward for tokenisation, at the Global Financial Regulators Summit, Anbu Dhabi.",
-      "id": "cde8caa331aa",
       "first_seen": "2026-12-14",
+      "key_points_zh": [],
+      "key_points_checked": false
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "PCAOB Posts 22 New Inspection Reports",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-posts-22-new-inspection-reports-2026",
+      "date": "2026-12-08",
+      "summary_en": "Visit the PCAOB’s Firm Inspection Reports page to find all inspection reports that the PCAOB has published. The reports can be sorted and filtered on that page by global network, country, year, and other criteria. The page also offers downloadable datasets with key information from the reports in machine-readable formats (CSV, XML, JSON).",
+      "trusted": true,
+      "id": "5b4fefe9b38a",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
       "title_zh": "",
       "intro": ""
     },
     {
+      "id": "21929b555764",
       "source": "IFAC",
       "title_en": "IFAC 2027 Business Plan: Listening, Delivering, and Advocating for the Global Accountancy Profession",
+      "title_zh": "",
+      "summary_en": "",
+      "summary_checked": true,
+      "date_checked": false,
+      "trusted": false,
+      "intro": "",
       "url": "https://www.ifac.org/knowledge-gateway/discussion/ifac-2027-business-plan-listening-delivering-and-advocating-global-accountancy-profession",
       "date": "2026-12-07",
-      "summary_en": "",
-      "id": "21929b555764",
       "first_seen": "2026-12-14",
+      "key_points_zh": [],
+      "key_points_checked": false
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "PCAOB Publishes Staff Guidance on Accumulating Identified Misstatements",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-on-accumulating-identified-misstatements",
+      "date": "2026-12-03",
+      "summary_en": "The Public Company Accounting Oversight Board (PCAOB) today published staff guidance to help auditors apply existing PCAOB standards when accumulating identified misstatements and to support more focused discussions with management and audit committees on matters that are significant to the financial reporting process.",
+      "trusted": true,
+      "id": "36c35ce4b35e",
+      "first_seen": "2026-12-18",
       "summary_checked": true,
       "title_zh": "",
       "intro": ""
@@ -108,6 +256,19 @@
       "key_points_checked": false
     },
     {
+      "source": "PCAOB",
+      "title_en": "PCAOB Welcomes Global Leaders to the 18th International Institute on Audit Regulation",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-welcomes-global-leaders-to-the-18th-international-institute-on-audit-regulation",
+      "date": "2026-12-02",
+      "summary_en": "The Public Company Accounting Oversight Board (PCAOB) today concluded its two-day 2026 International Institute on Audit Regulation, in Washington, DC. Established by the PCAOB in 2007, the event offers regulators from around the world a chance to discuss issues related to auditor oversight, audit quality, and investor protection.",
+      "trusted": true,
+      "id": "f72c508c3d91",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
       "id": "d41f470cbc6a",
       "source": "FSB",
       "title_en": "Ready for crisis: Are we the cranes of today? Turning resolution frameworks into effective action",
@@ -122,6 +283,19 @@
       "first_seen": "2026-12-06",
       "key_points_zh": [],
       "key_points_checked": false
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "Tom W. Collens Named PCAOB Chief Auditor",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/tom-w-collens-named-pcaob-chief-auditor",
+      "date": "2026-12-01",
+      "summary_en": "The Public Company Accounting Oversight Board (PCAOB) today announced that Tom W. Collens has been appointed the PCAOB’s Chief Auditor. In this role, Mr. Collens will lead the activities of the Office of the Chief Auditor (OCA), which advises the Board on the establishment of PCAOB auditing and related professional practice standards and supports their effective implementation and application.",
+      "trusted": true,
+      "id": "f256b47f0024",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
     },
     {
       "id": "9b8f2d51e1a4",
@@ -188,6 +362,33 @@
       "key_points_checked": false
     },
     {
+      "source": "IOSCO",
+      "title_en": "FR/08/2026 Thematic Review of the Recommendations on Sustainability-Related Practices, Policies, Procedures and Disclosure in Asset Management , Report of the Board of IOSCO",
+      "url": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD834.pdf",
+      "date": "2026-11-23",
+      "summary_en": "",
+      "id": "c5542e315083",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": "",
+      "key_points_checked": false,
+      "key_points_zh": []
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "PCAOB Posts Five New Inspection Reports and One Expanded Report",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-posts-five-new-inspection-reports-and-one-expanded-report-november-2026",
+      "date": "2026-11-23",
+      "summary_en": "Pursuant to PCAOB Rule 4009(d), the PCAOB today made public additional portions of the following previously issued inspection report because the firm did not address certain quality control issues to the satisfaction of the Board within the 12 months following the date of the report.",
+      "trusted": true,
+      "id": "bb9cae89a489",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
       "id": "95ce0f19c6f2",
       "source": "FSB",
       "title_en": "FSB publishes 2026 list of insurers subject to resolution standards",
@@ -202,6 +403,32 @@
       "first_seen": "2026-11-29",
       "key_points_zh": [],
       "key_points_checked": false
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "PCAOB Requests Comment on Proposal to Establish Permanent Inspection Program for Auditors of Broker-Dealers",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-requests-comment-on-proposal-to-establish-permanent-inspection-program-for-auditors-of-broker-dealers",
+      "date": "2026-11-19",
+      "summary_en": "Sensible, commonsense proposal would provide certainty and clarity to inspection program",
+      "trusted": true,
+      "id": "5f3685b73a77",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "PCAOB Approves Five-Year Strategic Plan and 2027 Budget",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-approves-five-year-strategic-plan-and-2027-budget",
+      "date": "2026-11-19",
+      "summary_en": "At an open meeting held today, the Public Company Accounting Oversight Board (PCAOB) approved its 2026-2030 strategic plan and fiscal year 2027 budget .",
+      "trusted": true,
+      "id": "9ee90584ee41",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
     },
     {
       "id": "c5f64f6e775a",
@@ -360,6 +587,19 @@
       "key_points_checked": false
     },
     {
+      "source": "PCAOB",
+      "title_en": "At Nov. 19 Open Meeting, PCAOB to Consider Strategic Plan and 2027 Budget, Proposal for Permanent Broker-Dealer Audit Inspection Program",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/at-nov-19-open-meeting--pcaob-to-consider-strategic-plan-and-2027-budget--proposal-for-permanent-broker-dealer-audit-inspection-program",
+      "date": "2026-11-12",
+      "summary_en": "The Public Company Accounting Oversight Board (PCAOB) will hold an open meeting at 10:00 a.m. ET on Thursday, November 19, 2026. At the meeting, the Board will consider the following:",
+      "trusted": true,
+      "id": "147b3b5ec44a",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
       "id": "0ac295f833aa",
       "source": "FSB",
       "title_en": "Peer Review of Türkiye",
@@ -392,6 +632,45 @@
       "key_points_checked": false
     },
     {
+      "source": "PCAOB",
+      "title_en": "PCAOB Announces New Specialized Units in Enforcement Division",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-announces-new-specialized-units-in-enforcement-division",
+      "date": "2026-11-10",
+      "summary_en": "The new units will deepen specialized expertise and sharpen focus on conduct posing significant risk to investors and audit integrity",
+      "trusted": true,
+      "id": "2f4ffd6e066f",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "PCAOB Issues Notices of Delinquency and Impending Withdrawal to 97 Audit Firms",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-issues-notices-of-delinquency-and-impending-withdrawal-to-97-audit-firms",
+      "date": "2026-11-06",
+      "summary_en": "The Public Company Accounting Oversight Board (PCAOB) today announced that it issued a Notice of Delinquency and Impending Withdrawal pursuant to PCAOB Rule 2107(h) , Constructive Withdrawal Requests , to 97 PCAOB-registered audit firms . Adopted by the Board in November 2024, the rule establishes a process intended to help the PCAOB maintain a more accurate public record of registered public accounting firms that are in operation and wish to remain registered with the Board. This marks the first use of that process.",
+      "trusted": true,
+      "id": "f0b2e68c7eee",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "PCAOB Seeks Stakeholder Feedback on Proposal to Update Rules Related to Auditor Comfort Letters",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-seeks-stakeholder-feedback-on-proposal-to-update-rules-related-to-auditor-comfort-letters",
+      "date": "2026-11-03",
+      "summary_en": "The Public Company Accounting Oversight Board (PCAOB) issued for public comment proposed targeted amendments to AS 6101, Letters for Underwriters and Certain Other Requesting Parties . The proposed targeted amendments would update outdated provisions of AS 6101, notably by removing the day-count convention that can prevent auditors from providing negative assurance as to subsequent changes in selected financial statement items in “comfort letters.” Comfort letters are an important source of information for underwriters to consider when companies raise capital.",
+      "trusted": true,
+      "id": "421a40d64582",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
       "id": "5573cc7134a7",
       "source": "FSB",
       "title_en": "FSB Regional Consultative Group for Europe meets in Bern",
@@ -406,6 +685,32 @@
       "first_seen": "2026-11-05",
       "key_points_zh": [],
       "key_points_checked": false
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "PCAOB Chairman Logothetis Statement on SEC Approval of Amendments to QC 1000",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-chairman-logothetis-statement-on-sec-approval-of-amendments-to-qc-1000",
+      "date": "2026-11-02",
+      "summary_en": "Public Company Accounting Oversight Board (PCAOB) Chairman Demetrios (Jim) Logothetis issued the following statement today after the U.S. Securities and Exchange Commission (SEC) approved targeted amendments to QC 1000, A Firm’s System of Quality Control. The amendments do not change QC 1000’s effective date, which is December 15, 2026.",
+      "trusted": true,
+      "id": "5b9ff71e1eef",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "PCAOB to Consider Proposal to Modernize Rules Related to Auditor Comfort Letters",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-to-consider-proposal-to-modernize-rules-related-to-auditor-comfort-letters",
+      "date": "2026-10-29",
+      "summary_en": "The Public Company Accounting Oversight Board (PCAOB) will hold an open meeting at 10:00 a.m. ET on Tuesday, November 3, 2026. At the meeting, the Board will consider issuing for public comment proposed targeted amendments to AS 6101, Letters for Underwriters and Certain Other Requesting Parties. The meeting is open to the public and will take place in the PCAOB’s Multi-Purpose Room (301) at 1666 K Street NW, Washington, DC. The public may also view the meeting via a livestream on the PCAOB’s event page , and a recording will be available after the meeting concludes.",
+      "trusted": true,
+      "id": "36a3d09b57db",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
     },
     {
       "id": "c38a1ab1ccd0",
@@ -424,6 +729,19 @@
       "key_points_checked": false
     },
     {
+      "source": "PCAOB",
+      "title_en": "Statement From the Board on Passing of Former Board Member Steven B. Harris",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/statement-from-the-board-on-passing-of-former-board-member-steven-b-harris",
+      "date": "2026-10-26",
+      "summary_en": "The Public Company Accounting Oversight Board issued the following statement on the passing of former Board Member Steven B. Harris.",
+      "trusted": true,
+      "id": "4768c99d8153",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
       "id": "b9afbf54e6aa",
       "source": "FSB",
       "title_en": "FSB Regional Consultative Group for Sub-Saharan Africa meets in Maseru",
@@ -440,6 +758,71 @@
       "key_points_checked": false
     },
     {
+      "source": "PCAOB",
+      "title_en": "PCAOB Standards and Emerging Issues Advisory Group to Meet on October 30",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-standards-and-emerging-issues-advisory-group-to-meet-on-october-30",
+      "date": "2026-10-23",
+      "summary_en": "The Public Company Accounting Oversight Board (PCAOB) will hold a meeting of its Standards and Emerging Issues Advisory Group on Friday, October 30, 2026, at 9:00 a.m. ET. The meeting is open to the public and will take place at the National Association of Home Builders building (1201 15th Street NW, Washington, DC). The public may also view the meeting via a livestream on the PCAOB’s event page .",
+      "trusted": true,
+      "id": "1ab0c99d0392",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "PCAOB Staff Update on 2025 Inspections of Public Company Audits Shows Continued Audit Quality Improvement",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-staff-update-on-2025-inspections-of-public-company-audits-shows-continued-audit-quality-improvement",
+      "date": "2026-10-22",
+      "summary_en": "Today, the Public Company Accounting Oversight Board (PCAOB) released a new staff Spotlight publication, “ Staff Update on 2025 Inspections of Public Company Audits .”",
+      "trusted": true,
+      "id": "73a60f28872e",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "PCAOB Posts 10 New Inspection Reports",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-posts-10-new-inspection-reports-october-2026",
+      "date": "2026-10-22",
+      "summary_en": "Visit the PCAOB’s Firm Inspection Reports page to find all inspection reports that the PCAOB has published. The reports can be sorted and filtered on that page by global network, country, year, and other criteria. The page also offers downloadable datasets with key information from the reports in machine-readable formats (CSV, XML, JSON).",
+      "trusted": true,
+      "id": "c68a67d0842c",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "Readout: PCAOB Chairman Jim Logothetis Meets With Counterparts in Hong Kong",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/readout--pcaob-chairman-jim-logothetis-meets-with-counterparts-in-hong-kong",
+      "date": "2026-10-21",
+      "summary_en": "On October 9, PCAOB Chairman Demetrios (Jim) Logothetis concluded a working visit to Hong Kong. During his time in Hong Kong, Chairman Logothetis met with Dr. David Sun, Chairman, the Accounting and Financial Reporting Council (AFRC), and Ms. Janey Lai, CEO, AFRC. He also met separately with Consul General Julie Eadeh.",
+      "trusted": true,
+      "id": "169abcddd3dd",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "Readout: PCAOB Chairman Jim Logothetis Meets With Counterparts in China",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/readout--pcaob-chairman-jim-logothetis-meets-with-counterparts-in-china",
+      "date": "2026-10-21",
+      "summary_en": "Last week, PCAOB Chairman Demetrios (Jim) Logothetis concluded a four-day working visit to mainland China. In Shanghai, Chairman Logothetis observed a PCAOB inspection and met with Consul General Christian Marchant. He is the first PCAOB Chairman to observe a PCAOB inspection in China. In Beijing, he met with U.S. Ambassador David Perdue, China Securities Regulatory Commission Chairman Wu Qing, and Ministry of Finance Vice Minister Guo Tingting.",
+      "trusted": true,
+      "id": "d4b3880061fc",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
       "id": "2f4ccb4a2693",
       "source": "FSB",
       "title_en": "Innovation and resilience: managing the risks of a changing financial system",
@@ -454,6 +837,19 @@
       "first_seen": "2026-10-25",
       "key_points_zh": [],
       "key_points_checked": false
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "PCAOB Investor Advisory Group to Meet on October 21",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-investor-advisory-group-to-meet-on-october-21",
+      "date": "2026-10-15",
+      "summary_en": "The Public Company Accounting Oversight Board (PCAOB) will hold a meeting of its Investor Advisory Group (IAG) on Wednesday, October 21, 2026, at 9:15 a.m. ET. The meeting is open to the public and will take place at the PCAOB’s headquarters (1666 K Street NW, Washington, DC). The public may also view the meeting via a livestream on the PCAOB’s event page .",
+      "trusted": true,
+      "id": "fc9a437a12c3",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
     },
     {
       "id": "04a12774b60b",
@@ -648,6 +1044,19 @@
       "key_points_checked": false
     },
     {
+      "source": "PCAOB",
+      "title_en": "Readout on the PCAOB’s Tokyo Meetings With Counterparts in Japan",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/readout-on-the-pcaob-s-tokyo-meetings-with-counterparts-in-japan",
+      "date": "2026-10-07",
+      "summary_en": "Today, PCAOB Chairman Demetrios (Jim) Logothetis concluded a four-day working visit to Japan. During the visit, Chairman Logothetis attended a Board Meeting of the International Forum of Independent Audit Regulators (IFIAR) in Tokyo. He also met with Mr. Toshitake Inoue, Director-General of the Policy and Market Bureau, Japan Financial Services Agency (FSA); Mr. Kenji Oki, Secretary-General of the Certified Public Accountants and Auditing Oversight Board (CPAAOB) and Director-General of International Audit and IFIAR Affairs, FSA; and Mr. Yuichiro Enomoto, Director, Office of International Audi",
+      "trusted": true,
+      "id": "05e7559d0925",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
       "id": "567426ab3767",
       "source": "IFAC",
       "title_en": "Accountancy Policy",
@@ -694,6 +1103,19 @@
       "first_seen": "2026-10-11",
       "key_points_zh": [],
       "key_points_checked": false
+    },
+    {
+      "source": "PCAOB",
+      "title_en": "Board Member Hauptman to Host PCAOB Forum for Small Business Auditors and Broker-Dealer Auditors in Richardson, Texas",
+      "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/board-member-hauptman-to-host-pcaob-forum-for-small-business-auditors-and-broker-dealer-auditors-in-richardson--texas",
+      "date": "2026-10-05",
+      "summary_en": "The Public Company Accounting Oversight Board (PCAOB) announced an in-person PCAOB forum on November 5, 2026 , for auditors of small businesses and broker-dealers. The one-day-event – part of a series of 2026 forums – will be hosted by Board Member Kyle S. Hauptman and will take place at the University of Texas at Dallas (800 W. Campbell Road, Richardson, Texas, 75080).",
+      "trusted": true,
+      "id": "cd0515b26f16",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "title_zh": "",
+      "intro": ""
     },
     {
       "id": "610ac3cf970e",
@@ -2160,6 +2582,19 @@
       "key_points_checked": false
     },
     {
+      "source": "PCAOB",
+      "title_en": "Spotlight: Staff Update on 2025 Inspections of Public Company Audits",
+      "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/documents/staff-update-2025-inspections-public-audits-spotlight.pdf?sfvrsn=474c23be_1",
+      "date": "2025",
+      "summary_en": "%PDF-1.4\r%����\r\n480 0 obj\r<>\rendobj\r            \r\nxref\r\n480 34\r\n0000000016 00000 n\r\n0000001983 00000 n\r\n0000002159 00000 n\r\n0000002195 00000 n\r\n0000004436 00000 n\r\n0000004904 00000 n\r\n0000005359 00000 n\r\n0000005473 00000 n\r\n0000005557 00000 n\r\n0000006019 00000 n\r\n0000006575 00000 n\r\n0000006995 00000 n\r\n0000007525 00000 n\r\n0000010846 00000 n\r\n0000014038 00000 n\r\n0000017126 00000 n\r\n0000020196 00000 n\r\n0000023252 00000 n\r\n0000026036 00000 n\r\n0000026603 00000 n\r\n0000026715 00000 n\r\n0000026802 00000 n\r\n0000027371 00000 n\r\n0000028015 00000 n\r\n0000031274 00000 n\r\n0000034770 00000 n\r\n0000039343 00000",
+      "id": "dca32ba46738",
+      "first_seen": "2026-12-18",
+      "summary_checked": true,
+      "date_checked": true,
+      "title_zh": "",
+      "intro": ""
+    },
+    {
       "id": "8352a2893d49",
       "source": "PCAOB",
       "title_en": "Spotlight: Insights on Culture and Audit Quality",
@@ -2762,7 +3197,7 @@
       "trusted": false,
       "intro": "PCAOB職員擬訂指引以協助落實PCAOB準則與規則。相關文件僅代表PCAOB職員意見，未必代表理事會立場，且非屬理事會之規則、政策或聲明。",
       "url": "https://pcaobus.org/oversight/standards/staff-guidance",
-      "date": "2017",
+      "date": "2017-11",
       "first_seen": "2026-07-20",
       "key_points_zh": [],
       "key_points_checked": false
